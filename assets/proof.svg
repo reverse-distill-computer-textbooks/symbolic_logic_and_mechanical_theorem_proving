@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180" role="img" aria-labelledby="t d">
+<title id="t">Clause refutation pipeline</title><desc id="d">Encode the negated goal with its premises, search for the empty clause, then replay the proof certificate.</desc>
+<rect width="720" height="180" rx="18" fill="#f4f7fd"/>
+<g stroke="#305486" stroke-width="2" fill="#fff"><rect x="24" y="42" width="192" height="99" rx="12"/><rect x="264" y="42" width="192" height="99" rx="12"/><rect x="504" y="42" width="192" height="99" rx="12"/><path d="M223 92h34m-9-7 9 7-9 7M463 92h34m-9-7 9 7-9 7" fill="none"/></g>
+<g text-anchor="middle" fill="#172b49" font-family="system-ui,sans-serif" font-size="19" font-weight="bold"><text x="120" y="83">Encode</text><text x="360" y="83">Search</text><text x="600" y="83">Replay</text></g>
+<g text-anchor="middle" fill="#334f67" font-family="system-ui,sans-serif" font-size="15"><text x="120" y="109">Premises + ¬goal</text><text x="360" y="109">Resolve toward ⊥</text><text x="600" y="109">Check cited steps</text></g></svg>

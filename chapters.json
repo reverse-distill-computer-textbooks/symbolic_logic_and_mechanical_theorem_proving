@@ -1,0 +1,77 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. From questions to proof obligations",
+    "part": "Logic foundations"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Boolean formulas and their models",
+    "part": "Logic foundations"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Reasoning about objects",
+    "part": "Logic foundations"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Ground instances and refutation",
+    "part": "Proof methods"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Resolution",
+    "part": "Proof methods"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Semantic and lock strategies",
+    "part": "Proof methods"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Linear proof search",
+    "part": "Proof methods"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Equality in theorem proving",
+    "part": "Proof methods"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Finding finite ground refutations",
+    "part": "Proof methods"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Programs as logical specifications",
+    "part": "Applications and perspective"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Deduction as answers, plans, and programs",
+    "part": "Applications and perspective"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. What mechanical proof does and does not deliver",
+    "part": "Applications and perspective"
+  },
+  {
+    "file": "docs/app-a.md",
+    "title": "Appendix A. Reading a unit-resolution program",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-b.md",
+    "title": "Appendix B. Checking the equality argument",
+    "part": "Appendices"
+  }
+]
